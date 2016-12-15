@@ -1,16 +1,16 @@
-Getting Started
+## Getting Started
 
 mpi-tensorflow.py scales TensorFlow 0.12 on large scale systems using Message Passing Interface (MPI) via mpi4py. Each MPI rank receives a disjoint partition of the input dataset, processes the local samples, and performs an MPI reduction of the gradients for each iteration.
 
-Example Commands
+## Examples
 
-The following commands will train LeNet-3 and a convolution network for CIFAR10 respectively.
+The following examples show how to train LeNet-3 and a convolution network for CIFAR10 respectively:
 
-mpirun -n 2 python mpi-tensorflow.py --data MNIST --conv_layers 20 50 --full_layers 500 --epochs 13 --train_batch 32
+    mpirun -n 2 python mpi-tensorflow.py --data MNIST --conv_layers 20 50 --full_layers 500 --epochs 13 --train_batch 32
 
-mpirun -n 2 python mpi-tensorflow.py --data CIFAR10 --conv_layers 32 32 64 --full_layers 64 --epochs 12 --train_batch 32
+    mpirun -n 2 python mpi-tensorflow.py --data CIFAR10 --conv_layers 32 32 64 --full_layers 64 --epochs 12 --train_batch 32
 
-Dataset Formats
+### Dataset Formats
 
 MaTEx TensorFlow supports MNIST and CIFAR binaries, CSV and PNetCDF formats. By default, it will download and train with MNIST.
 
