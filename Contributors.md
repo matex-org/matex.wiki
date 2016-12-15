@@ -5,6 +5,7 @@
 * Charles Siegel
 * Vinay Amatya
 * Tom Warfel
+* Joseph Manzano
 
 ### Project Alumni:
 * Jeyanthi Narasimhan
