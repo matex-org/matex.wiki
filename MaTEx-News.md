@@ -21,3 +21,7 @@
 ### July 2016
 
 1) MaTEx supports distributed implementation of AlexNet with TensorFlow by using MPI.
+
+### May 2016
+
+1) Our paper on Fault Tolerant Support Vector Machines is accepted at ICPP'16.
