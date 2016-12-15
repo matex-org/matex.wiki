@@ -1,6 +1,15 @@
-## Getting Started
+## Required Software
 
-mpi-tensorflow.py scales TensorFlow 0.12 on large scale systems using Message Passing Interface (MPI) via mpi4py. Each MPI rank receives a disjoint partition of the input dataset, processes the local samples, and performs an MPI reduction of the gradients for each iteration.
+* TensorFlow (0.7 or greater)
+* cuDNN (optional, but recommended)
+* mpi4py
+* pnetcdf (for parallel reading of large files)
+
+MaTEx-TensorFlow provides a set of scripts to provide a distributed memory implementation of TensorFlow using MPI. 
+
+The script is available in src/deeplearning/mpi-tensorflow.py
+
+Each MPI rank receives a disjoint partition of the input dataset, processes the local samples, and performs an MPI reduction of the gradients for each iteration. Please read the arxiv paper (Distributed TensorFlow with MPI - https://arxiv.org/abs/1603.02339) for more details.
 
 ## Examples
 
