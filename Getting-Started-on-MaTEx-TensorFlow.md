@@ -2,14 +2,16 @@
 
 * TensorFlow (0.7 or greater)
 * cuDNN (optional, but recommended)
-* mpi4py
-* pnetcdf (for parallel reading of large files)
+* mpi4py (MPI and python extensions of MPI)
+* pnetcdf (Parallel NetCDF format for parallel reading of large files, such as ImageNet)
+
+## Brief Description and Pointers
 
 MaTEx-TensorFlow provides a set of scripts to provide a distributed memory implementation of TensorFlow using MPI. 
 
 The script is available in src/deeplearning/mpi-tensorflow.py
 
-Each MPI rank receives a disjoint partition of the input dataset, processes the local samples, and performs an MPI reduction of the gradients for each iteration. Please read the arxiv paper (Distributed TensorFlow with MPI - https://arxiv.org/abs/1603.02339) for more details.
+MaTEx TensorFlow supports data parallelism (input dataset is split in compute nodes and the model/gradients are averaged at each step using MPI All-to-all reduction). Please read the arxiv paper (Distributed TensorFlow with MPI - https://arxiv.org/abs/1603.02339) for more details.
 
 ## Examples
 
@@ -28,16 +30,19 @@ MaTEx TensorFlow supports:
 * CSV file format
 * PNetCDF file format. 
 
-By default, it downloads the MNIST dataset automatically and executes 30 epochs for training.
+By default, it downloads the MNIST dataset automatically and executes 30 epochs for training using a single hidden layer of 30 neurons:
+
+    mpirun -n 2 python mpi-tensorflow.py
+
 The first time the MNIST, CIFAR10, or CIFAR100 datasets are used, they will be downloaded. Subsequent runs will reuse the downloaded data and only extract it.
 
 User-specified data is given by the --data CSV and --data PNETCDF command-line parameters. CSV also requires --filename <file.csv> where is a CSV file with the class label in the first column. It will be partitioned into a training, validation and testing set using --valid_pct and --test_pct, respectively. PNetCDF requires --filename <file1.nc> and --filename2 <file2.nc> where and are NetCDF files corresponding to training and testing data, respectively.
 
-Command-Line Interface
+### Command-Line Interface
 
-The following table lists command-line parameters, the default value, an additional example value, and a description of what they do.
+The following table lists command-line parameters, the default value, an additional example value, and their brief description:
 
-### Parameter	Default	Alt. Example	Description
+     Parameter	Default	Alt. Example	Description
 
     --conv_layers	None	32 32	numbers of features in convolutional layers with 5x5 window and stride of 2
 
@@ -70,5 +75,7 @@ The following table lists command-line parameters, the default value, an additio
     --error_batch	False	True	if set, breaks error and testing into batches. Does not take an argument.
 
     --top	1	5	sets how many of the top rated outputs will be checked against the label for correctness
+
+### Running AlexNet
 
 mpi-tensorflow_alexnet.py is a script that will train AlexNet from scratch. It only takes two parameters --train_data and --test_data with the arguments a pair of PNetCDF files containing the ILSVRC2012 training and validation sets.
