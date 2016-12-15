@@ -1,6 +1,7 @@
 ### December 2016
 
 1) Charles Siegel paper on Adaptive Neuron Apoptosis for Accelerating Deep Learning on Large Scale Systems at BigData'16.
+2) MaTEx-TensorFlow is now TensorFlow 0.12 compatible.
 
 ### October 2016
 
