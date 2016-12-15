@@ -1,6 +1,12 @@
+## This FAQ is for all MLDM algorithms other than Deep Learning
+
 Q: I want to use MaTEx on desktop/laptop. How should I select the number of processes to use?
 
-A: Please run the following command, which works on most linux and mac based systems: cat /proc/cpuinfo | grep processor | wc -l The output of this command should be the maximum number of processes that you should use.
+A: Please run the following command, which works on most linux and mac based systems: 
+
+    cat /proc/cpuinfo | grep processor | wc -l 
+
+The output of this command should be the maximum number of processes that you should use.
 
 Q. I want to use MaTEx on Amazon EC2. How should I get going?
 
@@ -12,7 +18,11 @@ A. To run MPI programs, it is always recommended to setup ssh keys. There are se
 
 Q. When I run MaTEx, it hangs. How should I solve it?
 
-A. MaTEx may hang, if the number of samples in the dataset is lesser than number of processes. For performance reaons, the number of samples should be significantly larger than number of processes. Please make sure that you can run a simple program such as mpirun -np 2 `echo hostname`. The actual number of processes can be changed to the number of processes you are using in the application.
+A. MaTEx may hang, if the number of samples in the dataset is lesser than number of processes. For performance reaons, the number of samples should be significantly larger than number of processes. Please make sure that you can run a simple program such as:
+
+    mpirun -np 2 `echo hostname`. 
+
+The actual number of processes can be changed to the number of processes you are using in the application.
 
 Q. Does MaTEx use OpenMP?
 
