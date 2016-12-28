@@ -15,11 +15,13 @@ MaTEx TensorFlow supports data parallelism (input dataset is split in compute no
 
 ## Examples
 
-The following examples show how to train LeNet-3 with MNIST and a convolution network for CIFAR10 respectively:
+The following examples show how to train LeNet-3 with MNIST, a convolution network for CIFAR10 respectively, and to train from a dataset.csv file:
 
     mpirun -n 2 python mpi-tensorflow.py --data MNIST --conv_layers 20 50 --full_layers 500 --epochs 13 --train_batch 32
 
     mpirun -n 2 python mpi-tensorflow.py --data CIFAR10 --conv_layers 32 32 64 --full_layers 64 --epochs 12 --train_batch 32
+
+    mpirun -n 2 python mpi-tensorflow.py --data CSV --filename dataset.csv --full_layers 500 400 300 --epochs 30 --train_batch 32
 
 ### Dataset Formats
 
