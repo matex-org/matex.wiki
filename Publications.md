@@ -1,3 +1,5 @@
+* **Deep Learning for Computational Chemistry**. Garrett Goh, Nathan Hodas and Abhinav Vishnu. Journal of Computational Chemistry (JCC'17)
+
 * **Adaptive Neuron Apoptosis for Accelerating Deep Learning on Large Scale Systems**. Charles Siegel, Jeff Daily and Abhinav Vishnu. International Conference on Big Data (BigData'16)
 
 * **Fault Tolerant Frequent Pattern Mining.** Sameh Shohdy, Abhinav Vishnu and Gagan Agrawal. International Conference on High Performance Computing (HiPC'16)
