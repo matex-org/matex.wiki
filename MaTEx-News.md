@@ -1,3 +1,7 @@
+### February 2016
+
+1) Our paper comparing Intel KNL and nVIDIA DGX-1 is accepted for publication at ParLearning'17 Workshop.
+
 ### December 2016
 
 1) Charles Siegel paper on Adaptive Neuron Apoptosis for Accelerating Deep Learning on Large Scale Systems at BigData'16.
