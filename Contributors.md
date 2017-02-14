@@ -6,6 +6,8 @@
 * Vinay Amatya
 * Tom Warfel
 * Joseph Manzano
+* Joshua Landwehr
+* Shuaiwen Leon Song
 
 ### Project Alumni:
 * Jeyanthi Narasimhan
