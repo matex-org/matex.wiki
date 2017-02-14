@@ -1,3 +1,5 @@
+* **Comparing NVIDIA DGX-1/Pascal and Intel Knights Landing on Deep Learning Workloads**. Nitin Gawande, Joshua Landwehr, Jeff Daily, Nathan Tallent, Abhinav Vishnu and Darren Kerbyson. ParLearning 2017
+
 * **Deep Learning for Computational Chemistry**. Garrett Goh, Nathan Hodas and Abhinav Vishnu. Journal of Computational Chemistry (JCC'17)
 
 * **Adaptive Neuron Apoptosis for Accelerating Deep Learning on Large Scale Systems**. Charles Siegel, Jeff Daily and Abhinav Vishnu. International Conference on Big Data (BigData'16)
