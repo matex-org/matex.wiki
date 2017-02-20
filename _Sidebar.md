@@ -1,4 +1,4 @@
-[Getting Started](https://github.com/GlobalArrays/ga/wiki/Getting-Started)
+[Getting Started](https://github.com/abhinavvishnu/matex/wiki/Getting-Started-on-MaTEx-TensorFlow)
 
 Compiling GA
 
