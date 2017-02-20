@@ -2,6 +2,7 @@
 
 * [Required Software](https://github.com/abhinavvishnu/matex/wiki/Required-Software)
 * [Supported Data Formats](https://github.com/abhinavvishnu/matex/wiki/Supported-Data-Formats)
+* [Command Line Options](https://github.com/abhinavvishnu/matex/wiki/Complete-List-of-Available-Command-Line-Options)
 * [Performance](https://github.com/abhinavvishnu/matex/wiki/MaTEx-Performance)
 
 [Getting Started with MaTEx Other ML Algorithms](https://github.com/abhinavvishnu/matex/wiki/FAQ-for-MaTEx-Other-ML-Algorithms)
