@@ -15,4 +15,6 @@ Getting Started with MaTEx-TensorFlow
 
 [Contributors](https://github.com/abhinavvishnu/matex/wiki/Contributors)
 
+[Contact](https://github.com/abhinavvishnu/matex/wiki/Contact)
+
 [Acknowledgement](https://github.com/abhinavvishnu/matex/wiki/Acknowledgement)
