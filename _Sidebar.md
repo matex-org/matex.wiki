@@ -12,4 +12,6 @@
 
 [Publications](https://github.com/abhinavvishnu/matex/wiki/Publications)
 
+[Contributors](https://github.com/abhinavvishnu/matex/wiki/Contributors)
+
 [Acknowledgement](https://github.com/abhinavvishnu/matex/wiki/Acknowledgement)
