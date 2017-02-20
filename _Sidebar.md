@@ -1,5 +1,6 @@
 [Getting Started](https://github.com/abhinavvishnu/matex/wiki/Getting-Started-on-MaTEx-TensorFlow)
 
+*  [MaTEx-TensorFlow](https://github.com/abhinavvishnu/matex/wiki/Getting-Started-on-MaTEx-TensorFlow)
 Compiling GA
 
 *  [Linux/MacOS Desktops](https://github.com/GlobalArrays/ga/wiki/GA-on-Linux-or-MacOS-Desktops)
