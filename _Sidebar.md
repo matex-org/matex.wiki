@@ -1,5 +1,7 @@
 [Getting Started with MaTEx-TensorFlow](https://github.com/abhinavvishnu/matex/wiki/Getting-Started-with-MaTEx-TensorFlow)
 
+* [Required Software](https://github.com/abhinavvishnu/matex/wiki/Required-Software)
+* [Supported Data Formats](https://github.com/abhinavvishnu/matex/wiki/Supported-Data-Formats)
 * [Performance](https://github.com/abhinavvishnu/matex/wiki/MaTEx-Performance)
 
 [Getting Started with MaTEx Other ML Algorithms](https://github.com/abhinavvishnu/matex/wiki/FAQ-for-MaTEx-Other-ML-Algorithms)
