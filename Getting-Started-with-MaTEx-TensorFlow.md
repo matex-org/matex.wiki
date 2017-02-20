@@ -1,18 +1,3 @@
-## Required Software
-
-* TensorFlow (0.7 or greater)
-* cuDNN (optional, but recommended)
-* mpi4py (MPI and python extensions of MPI)
-* pnetcdf (Parallel NetCDF format for parallel reading of large files, such as ImageNet)
-
-## Brief Description and Pointers
-
-MaTEx-TensorFlow provides a set of scripts to provide a distributed memory implementation of TensorFlow using MPI. 
-
-The script is available in src/deeplearning/mpi-tensorflow.py
-
-MaTEx TensorFlow supports data parallelism (input dataset is split in compute nodes and the model/gradients are averaged at each step using MPI All-to-all reduction). Please read the arxiv paper (Distributed TensorFlow with MPI - https://arxiv.org/abs/1603.02339) for more details.
-
 ## Examples
 
 The following examples show how to train LeNet-3 with MNIST, a convolution network for CIFAR10 respectively, and to train from a dataset.csv file:
