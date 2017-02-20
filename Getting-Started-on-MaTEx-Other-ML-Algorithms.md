@@ -1,15 +1,16 @@
-# Documentation and Support
+MaTEx supports other ML algorithms such as Support Vector Machines (SVM) by implementing Sequential Minimal Optimization (SMO) algorithm. MaTEx also provides MPI based implementation of k-means Clustering and Association Rule Mining (ARM).
 
-This page consists of documentation to get started, and expected data layout for various algorithms. 
-At the moment, it is embarrassingly small.
-
+## Download
+     git clone https://github.com/abhinavvishnu/matex
 ## Installation
 
-Please look at the INSTALL file in the top level directory.
-
+     mkdir build
+     cd build
+     ../configure && make -j 4 && make install
+     
 ## Dataset Layout
 
-MaTEx supports sparse data format. The dataset is expected to have one sample/vector on each line, separated by , or :.
+MaTEx Other ML Algorithms support sparse data format. The dataset is expected to have one sample/vector on each line, separated by , or :.
 
 ## Sample Data Layout for Classification Algorithms
 
@@ -21,7 +22,7 @@ Following format is also acceptable (equivalent to CSV format):
 
 class,col1,val1,col2,val2
 
-MaTEx ignores empty lines. The dataset may contain any arbitrary number of spaces.
+Empty lines are ignores. Each sample may contain arbitrary number of samples.
 
 ### Sample Data Layout for Clustering Algorithms
 
