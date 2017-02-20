@@ -6,4 +6,4 @@ MaTEx also supports K-means, Spectral Clustering algorithms for Clustering, Supp
 
 **MaTEx uses state-of-the-art programming models such as Message Passing Interface (MPI), CUDA and multi-threading models for targeting massively parallel systems readily available on modern desktops, supercomputers and cloud computing systems.**
 
-The required software such as mpich-3.1 is bundled with MaTEx. These package are automatically built, if they are not found on your system. Please refer to the support page for more details.Welcome!
+The required software such as mpich-3.1 is bundled with MaTEx. These package are automatically built, if they are not found on your system. Welcome!
