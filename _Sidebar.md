@@ -1,6 +1,7 @@
 [Getting Started with MaTEx-TensorFlow](https://github.com/abhinavvishnu/matex/wiki/Getting-Started-with-MaTEx-TensorFlow)
 
 * [Required Software](https://github.com/abhinavvishnu/matex/wiki/Required-Software)
+* [Running MaTEx-TensorFlow](https://github.com/abhinavvishnu/matex/wiki/Running-MaTEx-TensorFlow)
 * [Supported Data Formats](https://github.com/abhinavvishnu/matex/wiki/Supported-Data-Formats)
 * [Command Line Options](https://github.com/abhinavvishnu/matex/wiki/Complete-List-of-Available-Command-Line-Options)
 * [Performance](https://github.com/abhinavvishnu/matex/wiki/MaTEx-Performance)
