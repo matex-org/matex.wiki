@@ -1,8 +1,4 @@
-Getting Started
-*  [MaTEx-TensorFlow](https://github.com/abhinavvishnu/matex/wiki/Getting-Started-on-MaTEx-TensorFlow)
-*  [Other ML Algorithms](https://github.com/abhinavvishnu/matex/wiki/Getting-Started-on-MaTEx-Other-ML-Algorithms)
-
-[MaTEx-TensorFlow Performance](https://github.com/abhinavvishnu/matex/wiki/MaTEx-Performance)
+[FAQ for Other ML Algorithms](https://github.com/abhinavvishnu/matex/wiki/FAQ-for-MaTEx-Other-ML-Algorithms)
 
 [Publications](https://github.com/abhinavvishnu/matex/wiki/Publications)
 
