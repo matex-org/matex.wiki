@@ -29,10 +29,10 @@ MaTEx TensorFlow supports:
 
 * MNIST binary
 * CIFAR binary, 
-* CSV file format
+* CSV file format, and
 * PNetCDF file format. 
 
-By default, it downloads the MNIST dataset automatically and executes 30 epochs for training using a single hidden layer of 30 neurons:
+By default, the script downloads the MNIST dataset automatically and executes 30 epochs for training using a single hidden layer of 30 neurons:
 
     mpirun -n 2 python mpi-tensorflow.py
 
