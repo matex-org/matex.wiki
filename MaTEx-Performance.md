@@ -12,6 +12,8 @@ We test AlexNet, GoogLeNet, InceptionV3 and ResNet50 networks.
 
 ### Results
 
-![On Testbed 1](https://github.com/abhinavvishnu/matex/blob/master/src/deeplearning/charts/matex-tensorflow-gpu-speedup.png)
+Scaling of ImageNet Models relative to themselves on a single node, for testbeds 1 and 2 consisting, respectively, of GPUs and CPUs.
 
-![On Testbed 2](https://github.com/abhinavvishnu/matex/blob/master/src/deeplearning/charts/matex-tensorflow-cpu-speedup.png)
+![](https://github.com/abhinavvishnu/matex/blob/master/src/deeplearning/charts/matex-tensorflow-gpu-speedup.png)
+
+![](https://github.com/abhinavvishnu/matex/blob/master/src/deeplearning/charts/matex-tensorflow-cpu-speedup.png)
