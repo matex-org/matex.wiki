@@ -1,4 +1,4 @@
-Getting Started with MaTEx-TensorFlow
+[Brief Description of MaTEx-TensorFlow](https://github.com/abhinavvishnu/matex/wiki/Brief-Description-of-MaTEx-TensorFlow)
 
 * [Required Software](https://github.com/abhinavvishnu/matex/wiki/Required-Software)
 * [Running MaTEx-TensorFlow](https://github.com/abhinavvishnu/matex/wiki/Running-MaTEx-TensorFlow)
