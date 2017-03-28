@@ -17,4 +17,4 @@
 
 [Acknowledgement](https://github.com/abhinavvishnu/matex/wiki/Acknowledgement)
 
-[Old Version](https://github.com/abhinavvishnu/matex/wiki/MaTEx-TensorFlow-Old)
+[Old MaTEx-TensorFlow Notes](https://github.com/abhinavvishnu/matex/wiki/MaTEx-TensorFlow-Old)
