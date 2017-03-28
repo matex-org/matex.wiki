@@ -7,7 +7,7 @@ To install MaTEx TensorFlow, the following software is required:
 - Virtualenv and PIP 8 or above 
 - Access to the internet during the installation 
 - TCSH or Bash shell 
-- Linux Kernel above 3 ** 
+- Linux Kernel above 3
 - For GPU enabled clusters: CUDNN 4 and CUDA 7.5 
 
 MaTEx TensorFlow has been tested on the following environments:
