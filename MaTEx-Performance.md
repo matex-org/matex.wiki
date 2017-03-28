@@ -10,12 +10,8 @@
 
 We test AlexNet, GoogLeNet, InceptionV3 and ResNet50 networks.  
 
-MLP consists of two layers of 800 features each.
-
-CNN consists of two convolution layers of 16 and 32 features, with 5x5 windows, stride of 2, and after each a 2x2 max pooling layer, followed by a fully connected layer of 500 features.
-
 ### Results
 
-![On Testbed 1]()
+![On Testbed 1](https://github.com/abhinavvishnu/matex/blob/master/src/deeplearning/charts/matex-tensorflow-gpu-speedup.png)
 
-![On Testbed 2]()
+![On Testbed 2](https://github.com/abhinavvishnu/matex/blob/master/src/deeplearning/charts/matex-tensorflow-cpu-speedup.png)
