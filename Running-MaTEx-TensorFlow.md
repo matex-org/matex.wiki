@@ -24,7 +24,7 @@ most importantly -- we make our implementation available for broader use,
 under the umbrella of Machine Learning Toolkit for Extreme Scale (MaTEx) 
 at http://hpc.pnl.gov/matex.
 
-These git folder has all the requirements to install and run the alpha release 
+This git folder has all the requirements to install and run the alpha release 
 of MPI enabled tensorflow. This version is based on the 1.0.0 release of 
 tensorflow. It is based on modified parts of the back end of tensorflow with 
 MPI enabled operators and it will transparently parallelize the tensorflow 
@@ -52,9 +52,9 @@ Constraints and Known Bugs
 - The scripts will try to create an python virtual environment. Please do not 
 try to install this inside another virtual environment
 - Because of its alpha release, the operators will not handle multiple ranks in a single node with a single GPU, neither multiple parallel optimizer calls
-- To ensure that the operator is called, you need to use the tensorflow optimize or compute_gradients calls in your model
+- To ensure that the operator is called, you need to use the TensorFlow optimizer or compute_gradients calls in your model, rather than tf.gradients
 - To disable the extensions, please set the TF_MPI_ENABLE to 0 and to renable them set it to 1
-- Full Keras integration is on the works
+- Full Keras integration is in the works
 - Mapping of multiple GPUs and Ranks is forthcoming
 - For OpenMPI: the extensions do not behave well with EPOLL mode (known OpenMPI bug when redirecting output). Please use the poll MCA OPAL option:  --mca opal_event_include poll
 
@@ -64,25 +64,15 @@ INSTALL for TF MPI X alpha
 These folders have all the requirements to install and run the alpha release 
 of MPI enabled tensorflow. This version is based on the 1.0.0 release of 
 TensorFlow. It is based on an enhanced tensorflow back end with 
-MPI enabled operators and it will transparently parallelize the tensorflow 
+MPI enabled operators and it will transparently parallelize the TensorFlow 
 applications, as long as the data is initialize partitioned across the 
 computational resources. This packages contains wheels for both CPU and GPU 
 versions, as well as wheels for python 3.4 and 3.5 for x86_64.
 
-The required software package are given below:
+The required software package are given [here]!(https://github.com/abhinavvishnu/matex/wiki/Required-Software)
 
-- GCC 4.9.2 or above
-- OpenMPI 1.8.3 or above
-- Python 3.4.2
-- Autoconf, Make and m4
-- Virtualenv and PIP 8 or above
-- Access to the internet during the installation
-- TCSH or Bash shell
-- Linux Kernel above 3 **
-- For GPU enabled clusters: CUDNN 4 and CUDA 7.5 
-
-Please note that the kernel requirement is in asterick. That is because it is 
-a tensorflow requirement that can be circumvented by our scripts and setup 
+Please note that the kernel requirement is 
+a TensorFlow requirement that can be circumvented by our scripts and setup 
 (more on that later).
 
 Moreover, be aware that the CUDA environment when using an GPU cluster MUST
@@ -93,13 +83,13 @@ LD_LIBRARY_PATH).
 Installation
 ------------
 
-If you are using GPU enabled Tensorflow, you should set up the CUDNN_HOME 
+If you are using GPU enabled TensorFlow, you should set up the CUDNN_HOME 
 environment variable to point where the CUDNN should be found (the head 
 folder not the lib one).
 
 Aftwards, it is as simple as running source ./install_mpi_tf.sh or source 
 ./install_mpi_tf.csh based on your shell preference. Afterwards, you will be 
-in a virtual python environment that encapsulates the tensorflow changes (Your 
+in a virtual python environment that encapsulates the TensorFlow changes (Your 
 shell prompt should look differently). 
 
 [IMPORTANT:] A Note about older kernels
@@ -110,7 +100,7 @@ might not even run on your system. We have provided a small workaround to do
 this and we created the setAlias.[csh|sh] scripts to help alleviate the 
 transitions. This script sets the FAKE_SYSTEM_LIBS variable to point to where 
 the updated versions of the system libraries are (provided by this package too)
-and sets up an alias for a python enabled tensorflow (called pyflow) for 
+and sets up an alias for a python enabled TensorFlow (called pyflow) for 
 interactive sessions. To run inside a script, please check the examples 
 folders (py_scripts) to see how a single run would look like (it is not pretty 
 but functional).
@@ -164,4 +154,3 @@ $ sbatch -N 4 ./test4.sh
 
 You should start seeing learning rates decreasing and iterations per seconds 
 for AlexNet, GoogLeNet, ResNet and InceptionV3.
-
