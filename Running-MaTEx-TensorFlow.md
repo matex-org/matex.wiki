@@ -1,6 +1,3 @@
-MATEX Distributed TensorFlow Version 0.1
-========================================
-
 Deep Learning (DL) algorithms have become the de facto choice for data analysis. 
 Several DL implementations -- primarily limited to a single compute node -- 
 such as Caffe, TensorFlow, Theano and Torch have become readily available. 
