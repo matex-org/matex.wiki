@@ -3,8 +3,8 @@
 * [Required Software](https://github.com/abhinavvishnu/matex/wiki/Required-Software)
 * [Installing MaTEx TensorFlow: CPU](https://github.com/abhinavvishnu/matex/wiki/Installing-MaTEx-TensorFlow-cpu)
 * [Installing MaTEx TensorFlow: GPU](https://github.com/abhinavvishnu/matex/wiki/Installing-MaTEx-TensorFlow-gpu)
-* [MaTEx TensorFlow on Linux Kernels before 3.0](https://github.com/abhinavvishnu/matex/wiki/MaTEx-TensorFlow-older)
-* [Restarting the MaTEx TensorFlow environment](https://github.com/abhinavvishnu/matex/wiki/restart-MaTEx-TensorFlow)
+* [MaTEx TensorFlow on Linux Kernels before 3.0](https://github.com/abhinavvishnu/matex/wiki/MaTEx-TensorFlow-on-Linux-Kernels-before-3.0)
+* [Restarting the MaTEx TensorFlow environment](https://github.com/abhinavvishnu/matex/wiki/Restarting-the-MaTEx-TensorFlow-environment)
 * [Support Scripts](https://github.com/abhinavvishnu/matex/wiki/Support-Scripts)
 * [Performance](https://github.com/abhinavvishnu/matex/wiki/MaTEx-Performance)
 
