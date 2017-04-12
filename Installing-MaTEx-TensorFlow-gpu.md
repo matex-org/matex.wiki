@@ -1,6 +1,3 @@
-Installation for GPU
---------------------
-
 If you are using GPU enabled Tensorflow, you should set up the CUDNN_HOME
 environment variable to point where the CUDNN should be found (the head
 folder not the lib one).
