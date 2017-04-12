@@ -1,6 +1,3 @@
-Installation for CPU
---------------------
-
 From the root folder of your code:
 
 Installing for bash shells
