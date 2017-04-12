@@ -1,7 +1,8 @@
 [Getting Started on MaTEx-TensorFlow](https://github.com/abhinavvishnu/matex/wiki/Brief-Description-of-MaTEx-TensorFlow)
 
 * [Required Software](https://github.com/abhinavvishnu/matex/wiki/Required-Software)
-* [Installing MaTEx TensorFlow](https://github.com/abhinavvishnu/matex/wiki/Installing-MaTEx-TensorFlow)
+* [Installing MaTEx TensorFlow: CPU](https://github.com/abhinavvishnu/matex/wiki/Installing-MaTEx-TensorFlow-cpu)
+* [Installing MaTEx TensorFlow: GPU](https://github.com/abhinavvishnu/matex/wiki/Installing-MaTEx-TensorFlow-gpu)
 * [Support Scripts](https://github.com/abhinavvishnu/matex/wiki/Support-Scripts)
 * [Performance](https://github.com/abhinavvishnu/matex/wiki/MaTEx-Performance)
 
