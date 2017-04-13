@@ -3,11 +3,11 @@
 * Abhinav Vishnu (PI, Technical Lead)
 * Jeff Daily
 * Charles Siegel
-* Vinay Amatya
-* Tom Warfel
 * Joseph Manzano
+* Vinay Amatya
 * Joshua Landwehr
 * Shuaiwen Leon Song
+* Tom Warfel
 
 ### Project Alumni:
 * Jeyanthi Narasimhan
