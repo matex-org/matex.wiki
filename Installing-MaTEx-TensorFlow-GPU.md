@@ -24,3 +24,14 @@ shell prompt should look differently).
 ```
 [py_distro] $
 ```
+
+
+Note for DGX-1 and CUDA 8 users
+--------------------------------
+
+The default wheel uses CUDA 7.5. However, we have provided an option to install the wheel that support CUDA 8 and CUDNN 5.1. You just need to pass the parameter 8 to the installation script:
+
+```
+$ cd gpu/py3.x
+$ source ./install_mpi_tf.csh 8
+```
