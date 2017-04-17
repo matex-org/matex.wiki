@@ -1,22 +1,21 @@
-From the root folder of your code:
+The following instructions assume that you are in the matex/src/deeplearning folder
 
-Installing for bash shells
+Installation for bash shells
 
 ```
 $ cd cpu/py3.x
 $ source ./install_mpi_tf.sh
 ```
 
-Installing for C-shells
+Installation for C-shells
 
 ```
 $ cd cpu/py3.x
 $ source ./install_mpi_tf.csh
 ```
 
-Afterwards, you will be in a virtual python environment that
-encapsulates the tensorflow changes (Your
-shell prompt should look differently).
+This ensures that you are in a virtual python environment that encapsulates the TensorFLow changes. Your
+shell prompt should look differently.
 
 ```
 [py_distro] $
