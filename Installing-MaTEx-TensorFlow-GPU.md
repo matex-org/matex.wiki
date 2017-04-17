@@ -1,6 +1,5 @@
-If you are using GPU enabled Tensorflow, you should set up the CUDNN_HOME
-environment variable to point where the CUDNN should be found (the head
-folder not the lib one).
+If you are using GPU enabled Tensorflow, you should set up the CUDNN_HOME, CUDA_HOME, MPI_HOME and PYTHONHOME
+environment variables to point where the CUDNN library, the CUDA SDK, the MPI development files and Python 3.4 home directory should be found (the head folder not the lib one).
 
 From the root folder of your code:
 
