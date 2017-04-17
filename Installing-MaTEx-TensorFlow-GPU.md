@@ -1,7 +1,7 @@
-If you are using GPU enabled Tensorflow, you should set up the CUDNN_HOME, CUDA_HOME, MPI_HOME and PYTHONHOME
-environment variables to point where the CUDNN library, the CUDA SDK, the MPI development files and Python 3.4 home directory should be found (the head folder not the lib one).
+For using GPU enabled Tensorflow, you would need to set up the CUDNN_HOME, CUDA_HOME, MPI_HOME and PYTHONHOME
+environment variables to point where the CUDNN library, the CUDA SDK, MPI and Python 3.4 home directory should be found.
 
-For example, for bash shells:
+As an example, for bash shells:
 
 ```
 $ export CUDA_HOME=/where/nvcc/resides
@@ -10,25 +10,23 @@ $ export MPI_HOME=/where/mpi.h/lives
 $ export PYTHONHOME=/where/tensorflow/packages/will/be/installed 
 
 ```
-After all the preparation is complete. You can start your installation from the root folder of your code:
+Once the environment variables have been setup:
 
-Installing for bash shells
+Installation for bash shells
 
 ```
 $ cd gpu/py3.x
 $ source ./install_mpi_tf.sh
 ```
 
-Installing for C-shells
+Installation for C-shells
 
 ```
 $ cd gpu/py3.x
 $ source ./install_mpi_tf.csh
 ```
 
-Afterwards, you will be in a virtual python environment that
-encapsulates the tensorflow changes (Your
-shell prompt should look differently).
+Afterward, you will be in a virtual python environment that encapsulates the TensorFlow changes (Your shell prompt should look differently).
 
 ```
 [py_distro] $
@@ -38,7 +36,7 @@ shell prompt should look differently).
 Note for DGX-1 and CUDA 8 users
 --------------------------------
 
-The default wheel uses CUDA 7.5. However, we have provided an option to install the wheel that support CUDA 8 and CUDNN 5.1. You just need to pass the parameter 8 to the installation script:
+The default GPU wheel uses CUDA 7.5. However, we have provided an option to install the wheel that supports CUDA version 8 and CUDNN version 5.1. The parameter "8" should be provided as shown in the example below:
 
 ```
 $ cd gpu/py3.x
