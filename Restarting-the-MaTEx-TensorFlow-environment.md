@@ -1,6 +1,5 @@
-If you have already installed Tensorflow with our extensions, you will need to the run scripts
-to dump you back into the MPI Tensorflow environment. These scripts are duplicated across the
-CPU and GPU folders also.
+If you have already installed MaTEx-TensorFLow, you will need to the run scripts
+to dump you back into the MPI Tensorflow environment. These scripts are available for CPU and GPU clusters. 
 
 For bash shells
 
@@ -14,8 +13,7 @@ For C Shells
 $ source ./run_TFEnv.csh
 ```
 
-Afterwards, you should see the same virtual python
-environment as before.
+Afterward, you should see the same virtual python environment as before.
 
 ```
 [py_distro] $
