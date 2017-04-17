@@ -1,6 +1,16 @@
 If you are using GPU enabled Tensorflow, you should set up the CUDNN_HOME, CUDA_HOME, MPI_HOME and PYTHONHOME
 environment variables to point where the CUDNN library, the CUDA SDK, the MPI development files and Python 3.4 home directory should be found (the head folder not the lib one).
 
+For example, for bash shells:
+
+```
+$ export CUDA_HOME=/where/nvcc/resides
+$ export CUDNN_HOME=/where/cudnn/resides
+$ export MPI_HOME=/where/mpi.h/lives
+$ export PYTHONHOME=/where/tensorflow/packages/will/be/installed 
+
+```
+
 From the root folder of your code:
 
 Installing for bash shells
