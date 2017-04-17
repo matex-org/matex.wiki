@@ -10,8 +10,7 @@ $ export MPI_HOME=/where/mpi.h/lives
 $ export PYTHONHOME=/where/tensorflow/packages/will/be/installed 
 
 ```
-
-From the root folder of your code:
+After all the preparation is complete. You can start your installation from the root folder of your code:
 
 Installing for bash shells
 
