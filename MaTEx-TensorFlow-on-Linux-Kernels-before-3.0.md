@@ -1,8 +1,6 @@
-If you are using an older system (before Linux Kernel 3.0), TensorFlow 1.0
-will not be supported in your system. We have provided a small workaround to do
-this and we created the setAlias.[csh|sh] scripts to help alleviate the
-transitions. This scripts are replicated across the GPU and CPU folders
-and its usage is the same for both distributions.
+TensorFlow 1.0 is not officially supported on Linux kernel version < 3.0/
+
+We have provided a small workaround to handle this by creating setAlias.[csh|sh] scripts. These scripts are available for GPU and CPU clusters.
 
 For bash shells
 
@@ -17,13 +15,5 @@ For C Shells
 ```
 
 
-This script sets the FAKE_SYSTEM_LIBS variable to point to where
-the updated versions of the system libraries are (provided by this package too)
-and sets up an alias for a python enabled tensorflow (called pyflow) for
-interactive sessions. To run inside a script, please check the examples
-folders (py_scripts) to see how a single run would look like (it is not pretty
-but functional).
-
-YOU MUST RUN setAlias.sh OR setAlias.csh TO RUN ON OLDER KERNELS
-
-If you do not, you will get errors about libraries and binaries not found.
+This script sets the FAKE_SYSTEM_LIBS variable to point to the updated versions of the system libraries. It sets up an alias for a python enabled TensorFlow (called pyflow) for interactive sessions. To run a script, please check the examples
+folders (py_scripts) to see possible executions.
