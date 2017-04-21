@@ -1,3 +1,5 @@
+* **User-transparent Distributed TensorFlow**. Abhinav Vishnu, Joseph Manzano, Charles Siegel and Jeff Daily. Arxiv Report, 2017.
+
 * **Comparing NVIDIA DGX-1/Pascal and Intel Knights Landing on Deep Learning Workloads**. Nitin Gawande, Joshua Landwehr, Jeff Daily, Nathan Tallent, Abhinav Vishnu and Darren Kerbyson. ParLearning 2017
 
 * **Deep Learning for Computational Chemistry**. Garrett Goh, Nathan Hodas and Abhinav Vishnu. Journal of Computational Chemistry (JCC'17)
