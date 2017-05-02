@@ -1,4 +1,4 @@
-The following instructions assume that you are in the matex/src/deeplearning folder
+**The following instructions assume that you are in the matex/src/deeplearning folder**
 
 Installation for bash shells
 
