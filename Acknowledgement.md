@@ -8,7 +8,7 @@
 
 ### Supercomputer Time Allocation
 
-* Scalable MaTEx on Texas Advanced Computing Center 
+* Scalable MaTEx on Texas Advanced Computing Center (TACC)
 * Director's Discretionary Award - Oak Ridge Leadership Class Facility
 * Director's Discretionary Award - Argonne Leadership Class Facility
 
