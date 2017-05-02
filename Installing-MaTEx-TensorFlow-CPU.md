@@ -14,7 +14,7 @@ $ cd cpu/py3.x
 $ source ./install_mpi_tf.csh
 ```
 
-This ensures that you are in a virtual python environment that encapsulates the TensorFLow changes. Your
+This ensures that you are in a virtual python environment that encapsulates the TensorFlow changes. Your
 shell prompt should look differently.
 
 ```
