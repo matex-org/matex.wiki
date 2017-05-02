@@ -1,4 +1,4 @@
-**TensorFlow 1.0 is not officially supported on Linux kernel version < 3.0. However, this is a problem for many HPC systems and supercomputers which use the older version**
+**TensorFlow 1.0 is not officially supported on Linux kernel version < 3.0. However, this is a problem for many HPC systems and supercomputers which use older Linux kernels**
 
 We have provided a workaround to handle this by creating setAlias.[csh|sh] scripts. These scripts are available for GPU and CPU clusters.
 
