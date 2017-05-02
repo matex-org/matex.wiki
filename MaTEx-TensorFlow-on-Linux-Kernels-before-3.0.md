@@ -1,6 +1,6 @@
-TensorFlow 1.0 is not officially supported on Linux kernel version < 3.0/
+**TensorFlow 1.0 is not officially supported on Linux kernel version < 3.0. However, this is a problem for many HPC systems and supercomputers which use the older version**
 
-We have provided a small workaround to handle this by creating setAlias.[csh|sh] scripts. These scripts are available for GPU and CPU clusters.
+We have provided a workaround to handle this by creating setAlias.[csh|sh] scripts. These scripts are available for GPU and CPU clusters.
 
 For bash shells
 
@@ -16,4 +16,4 @@ For C Shells
 
 
 This script sets the FAKE_SYSTEM_LIBS variable to point to the updated versions of the system libraries. It sets up an alias for a python enabled TensorFlow (called pyflow) for interactive sessions. To run a script, please check the examples
-folders (py_scripts) to see possible executions.
+folders (py_scripts).
