@@ -1,6 +1,7 @@
-MaTEx-TensorFlow provides a distributed memory implementation of TensorFlow using MPI.
+MaTEx-TensorFlow provides a user-transparent distributed memory implementation of TensorFlow using MPI.
 
-The code is available in src/deeplearning/tensorflow
+The code is available in 
+    src/deeplearning/tensorflow
 
 Deep Learning (DL) algorithms have become the de facto choice for data analysis. Several DL implementations -- primarily limited to a single compute node -- such as Caffe, TensorFlow, Theano and Torch have become readily available. Distributed DL implementations capable of execution on large scale systems are becoming important to address the computational needs of large data produced by scientific simulations and experiments. Yet, the adoption of distributed DL faces significant impediments: 1) Most implementations require DL analysts to modify their code significantly -- which is a show-stopper, 2) Several distributed DL implementations are geared towards cloud computing systems -- which is inadequate for execution on massively paper supercomputers.
 
