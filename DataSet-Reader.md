@@ -47,5 +47,6 @@ DataSet class provides the following methods:
 
 None of which take any arguments, each of which returns the next batch (of sizes provided by DataSet class) of both data and labels as a list.
 
-==0.5==
-==0.6==
+== 0.5 ==
+
+== 0.6 ==
