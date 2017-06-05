@@ -46,3 +46,17 @@ DataSet class provides the following methods:
 ```
 
 None of which take any arguments, each of which returns the next batch (of sizes provided by DataSet class) of both data and labels as a list.
+
+
+
+# Table of Contents
+1. [Example](#example)
+2. [Example2](#example2)
+3. [Third Example](#third-example)
+
+## Example
+Ex
+## Example2
+Ex2
+## Third Example
+Ex3
