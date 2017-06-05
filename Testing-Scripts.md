@@ -1,3 +1,6 @@
+Python scripts to assist in building and training deep learning algorithms in TensorFlow.
+Additionally, Bash scripts are included to provide tests for these Python scripts and for MaTEx TensorFlow 
+itself.
 
 keras_nets.py provides classes for the following networks:
 * LeNet3
