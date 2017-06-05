@@ -38,6 +38,8 @@ DataSet class provides the following methods:
 
 None of which take any arguments, each of which returns the next batch (of sizes provided by DataSet class) of both data and labels as a list.
 
+Note that for CSV files, all rows must have the same number of elements, with the first element the label.
+
 ## 0.6
 
 In MaTEx 0.6, datasets.py has been integrated into TensorFlow.
@@ -74,3 +76,5 @@ DataSet class provides the following methods:
 ```
 
 None of which take any arguments, each of which returns the next batch (of sizes provided by DataSet class) of both data and labels as a list.
+
+Note that for CSV files, all rows must have the same number of elements, with the first element the label.
