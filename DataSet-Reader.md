@@ -1,21 +1,10 @@
-MaTEx TensorFlow Scripts
-===============================
+Included here is documentation for the DataSet class in MaTEx TensorFlow.
 
-Included here are Python scripts to assist in building and training deep learning algorithms in TensorFlow.
-Additionally, Bash scripts are included to provide tests for these Python scripts and for MaTEx TensorFlow 
-itself.
+# Table of Contents
+1. [MaTEx 0.5](#0.5)
+2. [MaTEx 0.6](#0.6)
 
-Required Packages (All should be installed when MaTEx TensorFlow is installed)
------------------
-* MaTEx TensorFlow, either CPU or GPU version
-* Keras 1.2.2 (not compatible with Keras 2.0)
-* mpi4py 2.0.0+
-* NumPy 1.12.1+
-* Six 1.10.0+
-
-Scripts for Data Loading and Network Creation
----
-
+## 0.5
 ```python
 data = DataSet(data_name, 
                train_batch_size=None, 
@@ -47,13 +36,5 @@ DataSet class provides the following methods:
 
 None of which take any arguments, each of which returns the next batch (of sizes provided by DataSet class) of both data and labels as a list.
 
-
-
-# Table of Contents
-1. [MaTEx 0.5](#0.5)
-2. [MaTEx 0.6](#0.6)
-
-## 0.5
-Ex
 ## 0.6
 Ex2
