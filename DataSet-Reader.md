@@ -50,10 +50,10 @@ None of which take any arguments, each of which returns the next batch (of sizes
 
 
 # Table of Contents
-1. [MaTEx 0.5](#MaTEx 0.5)
-2. [MaTEx 0.6](#MaTEx 0.6)
+1. [MaTEx 0.5](#0.5)
+2. [MaTEx 0.6](#0.6)
 
-## MaTEx 0.5
+## 0.5
 Ex
-## MaTEx 0.6
+## 0.6
 Ex2
