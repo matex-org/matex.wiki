@@ -6,6 +6,8 @@ Included here is documentation for the DataSet class in MaTEx TensorFlow.
 
 ## 0.5
 ```python
+from datasets import DataSet
+
 data = DataSet(data_name, 
                train_batch_size=None, 
                test_batch_size=None, 
@@ -37,4 +39,38 @@ DataSet class provides the following methods:
 None of which take any arguments, each of which returns the next batch (of sizes provided by DataSet class) of both data and labels as a list.
 
 ## 0.6
-Ex2
+
+In MaTEx 0.6, datasets.py has been integrated into TensorFlow.
+
+```python
+data = tf.DataSet(data_name, 
+                  train_batch_size=None, 
+                  test_batch_size=None, 
+                  normalize=1.0, 
+                  train_file=None,
+                  validation_file=None,
+                  test_file=None,
+                  valid_pct=0.0, 
+                  test_pct=0.0)
+```
+
+datasets.py provides the DataSet class, which reads MNIST, CIFAR, CSV and PNetCDF data in parallel.
+The DataSet class takes the following arguments:
+* data_name: "MNIST", "CIFAR10", "CIFAR100", "CSV" or "PNETCDF"
+* train_batch_size (optional): Size of a training batch for use with next_train_batch method 
+* test_batch_size (optional): Size of a testing batch for use with next_validation_batch and next_test_batch methods
+* normalize (optional): Float to divide all data entries by (default value is 1.0)
+* train_file (optional): Required for CSV or PNETCDF, the location of a file consisting of training data
+* validation_file (optional): Location of a file consisting of Validation data for CSV or PNETCDF
+* test_file (optional): Location of a file consisting of Testing data for CSV or PNETCDF
+* valid_pct (optional): Float.  If provided, for non-MNIST or PNETCDF data_name, will place this fraction of loaded data into a validation set
+* test_pct (optional): Float.  If provided, for non-MNIST or PNETCDF data_name, will place this fraction of loaded data into a testing set
+
+DataSet class provides the following methods:
+```python
+[data, labels] = data.next_train_batch()
+[data, labels] = data.next_validation_batch()
+[data, labels] = data.next_test_batch()
+```
+
+None of which take any arguments, each of which returns the next batch (of sizes provided by DataSet class) of both data and labels as a list.
