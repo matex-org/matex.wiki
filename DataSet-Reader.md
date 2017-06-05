@@ -50,13 +50,10 @@ None of which take any arguments, each of which returns the next batch (of sizes
 
 
 # Table of Contents
-1. [Example](#example)
-2. [Example2](#example2)
-3. [Third Example](#third-example)
+1. [MaTEx 0.5](#MaTEx 0.5)
+2. [MaTEx 0.6](#MaTEx 0.6)
 
-## Example
+## MaTEx 0.5
 Ex
-## Example2
+## MaTEx 0.6
 Ex2
-## Third Example
-Ex3
