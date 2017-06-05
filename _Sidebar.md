@@ -8,6 +8,7 @@
 * [Testing Scripts](https://github.com/matex-org/matex/wiki/Testing-Scripts)
 * [Performance](https://github.com/abhinavvishnu/matex/wiki/MaTEx-Performance)
 * [Restarting the MaTEx TensorFlow environment](https://github.com/abhinavvishnu/matex/wiki/Restarting-the-MaTEx-TensorFlow-environment)
+* [Running on PNNL Systems](https://github.com/matex-org/matex/wiki/Running-on-PNNL-Systems)
 
 [Getting Started with MaTEx Other ML Algorithms](https://github.com/abhinavvishnu/matex/wiki/FAQ-for-MaTEx-Other-ML-Algorithms)
 
