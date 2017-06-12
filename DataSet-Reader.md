@@ -53,7 +53,9 @@ data = tf.DataSet(data_name,
                   validation_file=None,
                   test_file=None,
                   valid_pct=0.0, 
-                  test_pct=0.0)
+                  test_pct=0.0,
+                  sep=',',
+                  label_col=True)
 ```
 
 datasets.py provides the DataSet class, which reads MNIST, CIFAR, CSV and PNetCDF data in parallel.
@@ -67,6 +69,8 @@ The DataSet class takes the following arguments:
 * test_file (optional): Location of a file consisting of Testing data for CSV or PNETCDF
 * valid_pct (optional): Float.  If provided, for non-MNIST or PNETCDF data_name, will place this fraction of loaded data into a validation set
 * test_pct (optional): Float.  If provided, for non-MNIST or PNETCDF data_name, will place this fraction of loaded data into a testing set
+* sep (optional): String.  Separator for CSV reader.  Usually ',' (the default) or '\t' for TSV files
+* label_col (optional): Bool.  If False, will not look for label column in CSV file
 
 DataSet class provides the following methods:
 ```python
