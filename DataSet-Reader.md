@@ -10,12 +10,12 @@ In MaTEx 0.6, datasets.py has been integrated into TensorFlow.
 
 ```python
 data = tf.DataSet(data_name, 
-                  train_batch_size=None, 
-                  test_batch_size=None, 
-                  normalize=1.0, 
                   train_file=None,
                   validation_file=None,
                   test_file=None,
+                  train_batch_size=None, 
+                  test_batch_size=None, 
+                  normalize=1.0, 
                   valid_pct=0.0, 
                   test_pct=0.0,
                   sep=',',
