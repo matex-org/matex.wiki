@@ -24,10 +24,10 @@ data = tf.DataSet(data_name,
 
 datasets.py provides the DataSet class, which reads MNIST, CIFAR, CSV, HDF5 and PNetCDF data in parallel.
 The DataSet class takes the following arguments:
-* data_name: "MNIST", "CIFAR10", "CIFAR100", "CSV", HDF5 or "PNETCDF"
-* train_file (optional): Required for CSV or PNETCDF, the location of a file consisting of training data
-* validation_file (optional): Location of a file consisting of Validation data for CSV or PNETCDF
-* test_file (optional): Location of a file consisting of Testing data for CSV or PNETCDF
+* data_name: "MNIST", "CIFAR10", "CIFAR100", "CSV", "HDF5" or "PNETCDF"
+* train_file (optional): Required for CSV, HDF5 or PNETCDF, the location of a file consisting of training data
+* validation_file (optional): Location of a file consisting of Validation data for CSV, HDF5 or PNETCDF
+* test_file (optional): Location of a file consisting of Testing data for CSV, HDF5 or PNETCDF
 * train_batch_size (optional): Size of a training batch for use with next_train_batch method 
 * test_batch_size (optional): Size of a testing batch for use with next_validation_batch and next_test_batch methods
 * normalize (optional): Float to divide all data entries by (default value is 1.0).
