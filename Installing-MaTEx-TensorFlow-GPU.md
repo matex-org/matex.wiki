@@ -1,7 +1,7 @@
 We have provided a set of scripts for easy installation on GPU clusters. We expect that minimal changes would be required to the script for installation.
 
-For using GPU enabled TensorFlow, you would need to set up the CUDNN_HOME, CUDA_HOME, MPI_HOME and PYTHONHOME
-environment variables to point where the CUDNN library, the CUDA SDK, MPI and Python 3.4 home directory should be found.
+For using GPU enabled TensorFlow, you would need to set up the CUDNN_HOME, CUDA_HOME, and MPI_HOME
+environment variables to point where the CUDNN library, the CUDA SDK, and MPI home directory should be found.
 
 As an example, for bash shells:
 
@@ -9,7 +9,6 @@ As an example, for bash shells:
 $ export CUDA_HOME=/where/nvcc/resides
 $ export CUDNN_HOME=/where/cudnn/resides
 $ export MPI_HOME=/where/mpi.h/lives
-$ export PYTHONHOME=/where/tensorflow/packages/will/be/installed 
 
 ```
 Once the environment variables have been setup:
