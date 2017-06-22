@@ -9,7 +9,9 @@ As an example, for bash shells:
 $ export MPI_HOME=/where/mpi.h/lives
 $ export PYTHONHOME=/where/tensorflow/packages/will/be/installed 
 
-```Installation for bash shells
+```
+
+Installation for bash shells
 
 ```
 $ cd matex/src/deeplearning
