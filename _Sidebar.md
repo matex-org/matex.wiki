@@ -3,7 +3,7 @@
 * [Required Software](https://github.com/abhinavvishnu/matex/wiki/Required-Software)
 * [Installing MaTEx-TensorFlow on CPU Clusters](https://github.com/abhinavvishnu/matex/wiki/Installing-MaTEx-TensorFlow-CPU)
 * [Installing MaTEx-TensorFlow on GPU Clusters](https://github.com/abhinavvishnu/matex/wiki/Installing-MaTEx-TensorFlow-GPU)
-* [MaTEx-TensorFlow on Older Linux Kernels (v<3.0)](https://github.com/abhinavvishnu/matex/wiki/MaTEx-TensorFlow-on-Linux-Kernels-before-3.0)
+* [MaTEx-TensorFlow on Older glibc(v<2.19)](https://github.com/matex-org/matex/wiki/MaTEx-TensorFlow-on-glibc-before-2.19)
 * [DataSet Reader](https://github.com/matex-org/matex/wiki/DataSet-Reader)
 * [Testing Scripts](https://github.com/matex-org/matex/wiki/Testing-Scripts)
 * [Performance](https://github.com/abhinavvishnu/matex/wiki/MaTEx-Performance)
