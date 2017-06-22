@@ -1,6 +1,6 @@
-**MaTEx-TensorFlow requires the following software packages:**
+**MaTEx-TensorFlow supports the following software packages:**
 
-- GCC 4.9.2 or above
+- GCC 4.9.2 or above (also tested with 4.8.5)
 - OpenMPI 1.8.3 or above
 - MVAPICH2 2.1a or above
 - Python 3.4.2
