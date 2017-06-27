@@ -2,9 +2,9 @@ Included here is documentation for the DataSet class in MaTEx TensorFlow.
 
 # Table of Contents
 1. [MaTEx 0.6](#0.6)
-    1.  [Examples](#Examples 0.6)
+    1.  [Examples](#Examples-0.6)
 2. [MaTEx 0.5](#0.5)
-    1.  [Examples](#Examples 0.5)
+    1.  [Examples](#Examples-0.5)
 
 ## 0.6
 
@@ -49,7 +49,7 @@ None of which take any arguments, each of which returns the next batch (of sizes
 
 Note that for CSV files, all rows must have the same number of elements, with the first element the label.
 
-### Examples 0.6
+### Examples-0.6
 
 Below we include several examples of use of our parallel dataset reader.
 
@@ -134,7 +134,7 @@ None of which take any arguments, each of which returns the next batch (of sizes
 
 Note that for CSV files, all rows must have the same number of elements, with the first element the label.
 
-### Examples 0.5
+### Examples-0.5
 
 Below we include several examples of use of our parallel dataset reader.
 
