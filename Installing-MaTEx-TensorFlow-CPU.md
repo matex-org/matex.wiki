@@ -5,7 +5,7 @@ For using CPU enabled TensorFlow, you would need to set up the MPI_HOME environm
 As an example, for bash shells:
 
 ```
-$ export MPI_HOME=/where/mpi_library/is/installed
+$ export MPI_HOME=/where/mpi_library/resides
 ```
 
 Installation for bash shells
