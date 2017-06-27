@@ -8,7 +8,7 @@ As an example, for bash shells:
 ```
 $ export CUDA_HOME=/where/nvcc/resides
 $ export CUDNN_HOME=/where/cudnn/resides
-$ export MPI_HOME=/where/mpi.h/lives
+$ export MPI_HOME=/where/mpi_library/resides
 
 ```
 Once the environment variables have been setup:
