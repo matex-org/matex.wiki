@@ -11,16 +11,14 @@ $ export MPI_HOME=/where/mpi_library/is/installed
 Installation for bash shells
 
 ```
-$ cd matex/src/deeplearning
-$ cd cpu/py3.x
+$ cd matex/src/deeplearning/tensorflow/cpu/py3.x
 $ source ./install_mpi_tf.sh
 ```
 
 Installation for C-shells
 
 ```
-$ cd matex/src/deeplearning
-$ cd cpu/py3.x
+$ cd matex/src/deeplearning/tensorflow/cpu/py3.x
 $ source ./install_mpi_tf.csh
 ```
 
