@@ -16,16 +16,14 @@ Once the environment variables have been setup:
 Installation for bash shells
 
 ```
-$ cd matex/src/deeplearning
-$ cd gpu/py3.x
+$ cd matex/src/deeplearning/tensorflow/gpu/py3.x
 $ source ./install_mpi_tf.sh
 ```
 
 Installation for C-shells
 
 ```
-$ cd matex/src/deeplearning
-$ cd gpu/py3.x
+$ cd matex/src/deeplearning/tensorflow/gpu/py3.x
 $ source ./install_mpi_tf.csh
 ```
 
