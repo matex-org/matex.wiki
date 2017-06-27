@@ -2,9 +2,7 @@ Included here is documentation for the DataSet class in MaTEx TensorFlow.
 
 # Table of Contents
 1. [MaTEx 0.6](#0.6)
-    1.  [Examples](#Examples-0.6)
 2. [MaTEx 0.5](#0.5)
-    1.  [Examples](#Examples-0.5)
 
 ## 0.6
 
