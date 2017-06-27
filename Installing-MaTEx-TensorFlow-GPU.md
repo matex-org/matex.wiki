@@ -43,3 +43,9 @@ The default GPU wheel uses CUDA 7.5. However, we have provided an option to inst
 $ cd gpu/py3.x
 $ source ./install_mpi_tf.csh 8
 ```
+
+Alternatively, the following script can also be used for CUDA 8 and CUDNN version 5.1: 
+```
+$ cd gpu/py3.x
+$ source ./install_mpi_tf_cuda8_0.csh 8
+```
