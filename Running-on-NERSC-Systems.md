@@ -12,6 +12,7 @@ Set the following environment variable:
 export MPI_HOME=/opt/cray/pe/mpt/7.4.4/gni/mpich-gnu/5.1
 ```
 
+
 On CORI, there is an installation of Matex-Tensorflow here (#1): /global/cscratch1/sd/vamatya/matex_github/src/deeplearning/tensorflow/cpu/py3.x
 
 Have /global/cscratch1/sd/vamatya/anaconda3/bin in your PATH: 
@@ -26,8 +27,7 @@ source run_TFEnv.sh
 ```
 Now this should activate the python virtual environment, within which we should now be able to use Matex-Tensorflow. 
 
-After this, Slurm batch script should be used to run Matex-Tensorflow on the compute nodes.  
-We have not had success in running tensorflow on the host-node on CORI yet (is probably not the best approach to run it). 
+After this, Slurm batch script should be used to run Matex-Tensorflow on the compute nodes. We have not had success in running tensorflow on the host-node on CORI yet (and is probably not the best approach to run it). 
 
 
 If the above doesn't work please follow following instructions.  
