@@ -32,22 +32,26 @@ loss = categorical_crossentropy(net.y_, net.y)
 
 Each of which has properties x, a placeholder for data, y_, a placeholder for labels, and y, the predicted output.
 
-Testing Scripts, Backend Scripts, and Data
+Testing Example Scripts
 ---
 
-Run test1.sh and test4.sh on 1 and 4 nodes.
+To run examples in $MATEX_ROOT/src/deeplearning/tensorflow/examples/(glibc_before_2.19 or glibc_after_2.19) 
+
+- Imagenet
+- MNIST
 
 ```
-sbatch test1.sh
-sbatch test4.sh
+sbatch Imagenet/ImageNet_tme_hybrid.sh
+sbatch MNIST/Lenet_tf.sh
 ```
 
 Additional files used for testing:
-* pnetcdf.py: helper functions for loading PNetCDF files
-* mnist.csv: MNIST Dataset as a CSV for testing
-* mnist_train.nc, mnist_test.nc: MNIST Dataset as PNetCDFs for testing
-* keras_layers.py: helper Keras layers for constructing networks in keras_nets.py
-* test1.sh: testing script for 1 node
-* test4.sh: testing script for 4 nodes
-* lenet3.py: testing script which trains LeNet3 network
-* time_test.py: testing script computing timings for ImageNet model networks
+* MNIST/tf_lenet3.py : example python script for training deep network on MNIST data.
+* MNIST/keras_lenet3.py : example python script for training deep network on MNIST data using keras. 
+ 
+* MNIST/LeNet_tf.sh : example script for submitting batch job for deep network for MNIST data.
+* MNIST/LeNet_keras.sh : example script for submitting batch job for deep network for MNIST data using keras. 
+
+* Imagenet/keras_timetest.py: example python script for training deep network/s on Imagenet data. 
+* Imagenet/keras_helpers.py: helper Keras layers for constructing networks in keras_timetest.py
+* Imagenet/ImageNet_tme_keras.sh: example script for submitting batch job for deep network Imagenet data using keras. 
