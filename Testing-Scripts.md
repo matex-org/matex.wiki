@@ -10,7 +10,7 @@ Required Packages (All should be installed when MaTEx TensorFlow is installed)
 * NumPy 1.12.1+
 * Six 1.10.0+
 
-keras_nets.py provides classes for the following networks:
+keras_helpers.py provides classes for the following networks:
 * LeNet3
 * AlexNet
 * GoogLeNet
@@ -47,11 +47,14 @@ sbatch MNIST/Lenet_tf.sh
 
 Additional files used for testing:
 * MNIST/tf_lenet3.py : example python script for training deep network on MNIST data.
-* MNIST/keras_lenet3.py : example python script for training deep network on MNIST data using keras. 
- 
+* MNIST/keras_lenet3.py : example python script for training deep network on MNIST data using Keras. 
+* MNIST/hybrid_lenet3.py : example python script for training deep network, with network design in Keras and solver algorithm in Tensorflow. 
 * MNIST/LeNet_tf.sh : example script for submitting batch job for deep network for MNIST data.
-* MNIST/LeNet_keras.sh : example script for submitting batch job for deep network for MNIST data using keras. 
-
-* Imagenet/keras_timetest.py: example python script for training deep network/s on Imagenet data. 
-* Imagenet/keras_helpers.py: helper Keras layers for constructing networks in keras_timetest.py
-* Imagenet/ImageNet_tme_keras.sh: example script for submitting batch job for deep network Imagenet data using keras. 
+* MNIST/LeNet_keras.sh : example script for submitting batch job for deep network for MNIST data using Keras.
+* MNIST/LeNet_hybrid.sh : example script for submitting batch job for deep network for MNIST data using Keras for network and solver algorithm in Tensorflow.
+ 
+* Imagenet/keras_timetest.py : example python script for training deep network/s on Imagenet data. 
+* Imagenet/keras_helpers.py : helper Keras layers for constructing networks in keras_timetest.py.
+* Imagenet/hybrid_timetest.py : example python script for training deep network/s on Imagenet data, with network design in Keras and solver algorithm in Tensorflow. 
+* Imagenet/ImageNet_tme_keras.sh : example script for submitting batch job for deep network Imagenet data using Keras. 
+* Imagenet/ImageNet_tme_hybrid.sh : example script for submitting batch job for deep network Imagenet data using Keras for network design and solver algorithm in Tensorflow. 
