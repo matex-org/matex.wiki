@@ -14,7 +14,7 @@ export MPI_HOME=/opt/cray/pe/mpt/7.4.4/gni/mpich-gnu/5.1
 
 
 
-On CORI, there is an installation of Matex-Tensorflow here (#1): /global/cscratch1/sd/vamatya/matex_github/src/deeplearning/tensorflow/cpu/py3.x
+On CORI, there is an installation of Matex-Tensorflow here (#1): /global/cscratch1/sd/vamatya/matex
 
 Have /global/cscratch1/sd/vamatya/anaconda3/bin in your PATH: 
 
