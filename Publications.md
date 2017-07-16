@@ -1,5 +1,7 @@
 * **What does fault tolerant Deep Learning need from MPI?**. Vinay Amatya, Abhinav Vishnu,  Charles Siegel and Jeff Daily. EuroMPI/USA, 2017.
 
+* **Generating Performance Models for Irregular Applications**. Ryan Friese, Nathan Tallent, Abhinav Vishnu,  Darren Kerbyson and Adolfy Hoisie. IPDPS, 2017.
+
 * **User-transparent Distributed TensorFlow**. Abhinav Vishnu, Joseph Manzano, Charles Siegel and Jeff Daily. Arxiv Report, 2017.
 
 * **Comparing NVIDIA DGX-1/Pascal and Intel Knights Landing on Deep Learning Workloads**. Nitin Gawande, Joshua Landwehr, Jeff Daily, Nathan Tallent, Abhinav Vishnu and Darren Kerbyson. ParLearning 2017
