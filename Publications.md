@@ -1,4 +1,4 @@
-* **what does fault tolerant Deep Learning need from MPI?**. Vinay Amatya, Abhinav Vishnu,  Charles Siegel and Jeff Daily. EuroMPI/USA, 2017.
+* **What does fault tolerant Deep Learning need from MPI?**. Vinay Amatya, Abhinav Vishnu,  Charles Siegel and Jeff Daily. EuroMPI/USA, 2017.
 
 * **User-transparent Distributed TensorFlow**. Abhinav Vishnu, Joseph Manzano, Charles Siegel and Jeff Daily. Arxiv Report, 2017.
 
