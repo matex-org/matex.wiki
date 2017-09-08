@@ -1,3 +1,5 @@
+* **Desh: Deep Learning for HPC System Health Resilience**. Anwesha Das, Abhinav Vishnu, Charles Siegel and Frank Mueller. SC Poster, 2017
+
 * **What does fault tolerant Deep Learning need from MPI?**. Vinay Amatya, Abhinav Vishnu,  Charles Siegel and Jeff Daily. EuroMPI/USA, 2017.
 
 * **Generating Performance Models for Irregular Applications**. Ryan Friese, Nathan Tallent, Abhinav Vishnu,  Darren Kerbyson and Adolfy Hoisie. IPDPS, 2017.
