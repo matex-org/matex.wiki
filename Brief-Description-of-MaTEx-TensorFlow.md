@@ -7,4 +7,4 @@ For more details, please read our arXiv paper [User-transparent Distributed Tens
 2. Support for data parallelism -- which is sufficient for the majority of DL implementations
 3. Support for parallel data readers including formats such as MNIST, CIFAR-10/100, CSV, HDF5, and Parallel NETCDF (PNETCDF).
 
-This git folder has all the requirements to install and run of MPI enabled TensorFlow. MaTEx-TensorFlow is based on the 1.0 .0 release of TensorFlow. 
+This git folder has all the requirements to install and run of MPI enabled TensorFlow. MaTEx-TensorFlow is based on the 1.7.0 release of TensorFlow. 
