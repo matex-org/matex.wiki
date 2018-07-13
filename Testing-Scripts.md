@@ -1,3 +1,12 @@
+Currently, the primary testing script is keras_lenet3.py, located in: 
+
+matex/src/deeplearning/tensorflow/examples/glibc_after_2.19/MNIST_KERAS
+
+
+***
+Old Testing Scripts
+***
+
 Python scripts to assist in building and training deep learning algorithms in TensorFlow.
 Additionally, Bash scripts are included to provide tests for these Python scripts and for MaTEx TensorFlow 
 itself.
@@ -5,7 +14,6 @@ itself.
 Required Packages (All should be installed when MaTEx TensorFlow is installed)
 -----------------
 * MaTEx TensorFlow, either CPU or GPU version
-* Keras 1.2.2 (not compatible with Keras 2.0)
 * mpi4py 2.0.0+
 * NumPy 1.12.1+
 * Six 1.10.0+
