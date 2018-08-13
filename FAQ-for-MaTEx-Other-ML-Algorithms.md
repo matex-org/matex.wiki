@@ -30,4 +30,4 @@ A. At the moment, OpenMP is not used by any MaTEx program. This is likely to cha
 
 Q. Does MaTEx work on GPUs?
 
-A. No. Currently, we have no plans to support GPUs.
+A. Yes
